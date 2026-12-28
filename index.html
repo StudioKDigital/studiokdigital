@@ -173,7 +173,7 @@ details p{max-width:680px;padding-bottom:18px;color:var(--muted);margin:0;animat
 .mlnote{color:var(--muted);font-size:12px;max-width:520px;margin:0 auto 18px}
 .cta .actions{justify-content:center}
 .cc{position:fixed;left:12px;bottom:16px;z-index:60;max-width:420px;padding:16px;border-radius:20px;font-size:13px}
-.cc .row{display:flex;gap:8px;margin-top:12px}.cc .btn{min-height:40px;padding:0 18px;font-size:12px}
+.cc.glass{background:#2c0b14;border-color:rgba(255,255,255,.18);box-shadow:0 12px 32px rgba(0,0,0,.35)}.cc .row{display:flex;gap:8px;margin-top:12px}.cc .btn{min-height:40px;padding:0 18px;font-size:12px}
 footer{padding:34px 0 110px;background:#160708;color:var(--muted);font-size:12px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{color:var(--ice);text-decoration:none}
@@ -227,6 +227,17 @@ footer a{color:var(--ice);text-decoration:none}
 :root[data-theme="dark"] .ic{background:rgba(255,255,255,.09);color:var(--acc)}:root[data-theme="dark"] .badge-pill{background:rgba(255,255,255,.1)}:root[data-theme="dark"] .price{color:var(--acc)}
 :root[data-theme="dark"] .btn,:root[data-theme="dark"] .mbtn,:root[data-theme="dark"] .gbtns .call,:root[data-theme="dark"] .ig-btns span:first-child{background:#f6efe8;color:#3a0f1a}
 :root[data-theme="dark"] .btn.secondary{background:transparent;color:var(--ink)}:root[data-theme="dark"] .how li::before{color:#1e0a0d}
+#portfolio .sites{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+#portfolio .site{display:flex;flex-direction:column;color:inherit;text-decoration:none}
+#portfolio .site .shot{aspect-ratio:1330/790}
+#portfolio .site .body{display:flex;flex-direction:column;flex:1}
+#portfolio .visit{margin-top:auto;padding-top:16px;color:var(--acc);font-weight:500;font-size:15px}
+#portfolio .site:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+#portfolio .exp-title{margin:46px 0 4px;font:400 24px/1.3 var(--serif)}
+#portfolio .exp{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:0;padding:0;list-style:none}
+#portfolio .exp li{padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
+#portfolio .exp strong{display:block;color:var(--ink);font-weight:500;font-size:16px}
+@media (max-width:900px){#portfolio .sites,#portfolio .exp{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -313,15 +324,30 @@ footer a{color:var(--ice);text-decoration:none}
 </div></section>
 
 <section class="section band" id="portfolio" aria-labelledby="portfolio-title"><div class="wrap">
-<span class="eyebrow">Portfolio</span>
+<span class="eyebrow">Projets</span>
 <h2 id="portfolio-title">Quelques projets, <em>pour voir ma façon de travailler.</em></h2>
-<p class="intro">Des projets réalisés en création de marque, stratégie et web.</p>
-<!-- IMAGES : dans chaque .shot, ajoute <img src="projet1.jpg" alt="Description" width="800" height="600" loading="lazy"> -->
-<div class="portfolio-grid">
-<article class="project glass"><div class="shot"></div><div class="body"><span class="pack-tag">Stratégie &amp; visibilité</span><h3>Diagnostiqueur immobilier</h3><p>Structuration marketing et visibilité digitale d'une entreprise de diagnostic immobilier : SEO, Google Ads, Analytics, emailing.</p></div></article>
-<article class="project glass"><div class="shot s2"></div><div class="body"><span class="pack-tag">Création de marque</span><h3>Marque de bijoux</h3><p>Création de ma propre marque, de l'identité visuelle à la boutique en ligne.</p></div></article>
-<article class="project glass"><div class="shot s3"></div><div class="body"><span class="pack-tag">Présence digitale</span><h3>Essentielle Madagascar</h3><p>Présence digitale d'une créatrice d'huiles essentielles artisanales.</p></div></article>
+<p class="intro">Deux sites à visiter en vrai. Cliquez, défilez, testez.</p>
+
+<div class="sites">
+<a class="project glass site" href="https://ayahstudio.fr" target="_blank" rel="noopener">
+<div class="shot"><img src="images/projet-nur-journal.jpg" alt="Page d'accueil du site Nur Journal" width="1330" height="790" loading="lazy"></div>
+<div class="body"><span class="pack-tag">Projet maison · Page de lancement</span><h3>Nur Journal</h3>
+<p>Le site de ma marque de papeterie : le produit mis en scène, les réponses aux questions et l'inscription au lancement.</p>
+<span class="visit">Visiter le site ↗</span></div></a>
+
+<a class="project glass site" href="https://warm-part-270485.framer.app" target="_blank" rel="noopener">
+<div class="shot"><img src="images/projet-arcade-sucree.jpg" alt="Page d'accueil du site Arcade Sucrée" width="1330" height="790" loading="lazy"></div>
+<div class="body"><span class="pack-tag">Boutique fictive · Démonstration</span><h3>Arcade Sucrée</h3>
+<p>Une confiserie imaginée pour montrer ce qu'un commerce peut proposer : le client compose son sachet de bonbons au gramme près.</p>
+<span class="visit">Visiter le site ↗</span></div></a>
 </div>
+
+<h3 class="exp-title">Et avant ça</h3>
+<ul class="exp">
+<li><strong>Diagnostic immobilier</strong>SEO, Google Ads, Analytics et emailing pour une entreprise du secteur.</li>
+<li><strong>Marque de bijoux</strong>Ma propre marque, de l'identité visuelle à la boutique en ligne.</li>
+<li><strong>Essentielle Madagascar</strong>Présence digitale d'une créatrice d'huiles essentielles artisanales.</li>
+</ul>
 </div></section>
 
 <section class="section about-sec dark" id="about" aria-labelledby="about-title"><div class="wrap about">
