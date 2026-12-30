@@ -237,6 +237,13 @@ footer a{color:var(--ice);text-decoration:none}
 #portfolio .exp{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:0;padding:0;list-style:none}
 #portfolio .exp li{padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
 #portfolio .exp strong{display:block;color:var(--ink);font-weight:500;font-size:16px}
+#portfolio .vedette{grid-column:1/-1;display:grid;grid-template-columns:1.55fr 1fr}
+#portfolio .vedette .shot{aspect-ratio:16/10}#portfolio .vedette .body{justify-content:center;padding:28px 34px}#portfolio .vedette .visit{margin-top:0}
+#portfolio .long{container-type:size}#portfolio .long img{height:auto;object-fit:fill;animation:defile 18s ease-in-out infinite alternate}
+@keyframes defile{0%,14%{transform:translateY(0)}86%,100%{transform:translateY(calc(-100% + 100cqh))}}
+#portfolio .reveal:not(.on) .long img{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#portfolio .long img{animation:none}}
+@media(max-width:900px){#portfolio .vedette{display:flex}#portfolio .vedette .shot{aspect-ratio:4/3}#portfolio .vedette .body{padding:20px 22px 24px}#portfolio .vedette .visit{margin-top:auto}}
 .devis-intro{margin:44px 0 0;color:var(--muted);font-size:16px}
 .doors.devis{grid-template-columns:repeat(2,1fr);max-width:713px;margin:20px auto 0}.doors.devis .price{font-size:30px}
 @media (max-width:900px){.doors.devis{grid-template-columns:1fr;max-width:none}}
@@ -334,9 +341,15 @@ footer a{color:var(--ice);text-decoration:none}
 <section class="section band" id="portfolio" aria-labelledby="portfolio-title"><div class="wrap">
 <span class="eyebrow">Projets</span>
 <h2 id="portfolio-title">Quelques projets, <em>pour voir ma façon de travailler.</em></h2>
-<p class="intro">Deux sites à visiter en vrai. Cliquez, défilez, testez.</p>
+<p class="intro">Trois sites à visiter en vrai. Cliquez, défilez, testez.</p>
 
 <div class="sites">
+<a class="project glass site vedette" href="/demo/faitage" target="_blank" rel="noopener">
+<div class="shot long"><img src="images/projet-faitage.jpg" alt="Page entière du site Faîtage : la maison en 3D, la liste des diagnostics et la demande de devis" width="1280" height="2999" loading="lazy"></div>
+<div class="body"><span class="pack-tag">Cabinet fictif · Démonstration</span><h3>Faîtage Diagnostics</h3>
+<p>Un diagnostiqueur immobilier imaginé pour l'occasion. Le client répond à quatre questions, les pièces à contrôler s'allument dans la maison, et sa demande de devis part avec la bonne liste.</p>
+<span class="visit">Essayer la démo ↗</span></div></a>
+
 <a class="project glass site" href="https://ayahstudio.fr" target="_blank" rel="noopener">
 <div class="shot"><img src="images/projet-nur-journal.jpg" alt="Page d'accueil du site Nur Journal" width="1330" height="790" loading="lazy"></div>
 <div class="body"><span class="pack-tag">Projet maison · Page de lancement</span><h3>Nur Journal</h3>
